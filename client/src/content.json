@@ -1,0 +1,38 @@
+{
+  "empresaInfo": {
+    "nome": "Nome da Empresa",
+    "slogan": "Slogan impactante aqui",
+    "descricao": "Descrição detalhada sobre a empresa e seus valores.",
+    "telefone": "(11) 99999-9999",
+    "email": "contato@empresa.com.br",
+    "endereco": "Endereço Completo, 123",
+    "horario": "Segunda a Sexta: 8h às 18h",
+    "whatsapp": "5511999999999",
+    "instagram": "@empresa",
+    "facebook": "empresa"
+  },
+  "servicos": [
+    {
+      "titulo": "Serviço 1",
+      "descricao": "Descrição do serviço 1",
+      "icone": "⚡"
+    },
+    {
+      "titulo": "Serviço 2",
+      "descricao": "Descrição do serviço 2",
+      "icone": "🎯"
+    }
+  ],
+  "depoimentos": [
+    {
+      "nome": "Cliente 1",
+      "texto": "Excelente trabalho!",
+      "avaliacao": 5
+    }
+  ],
+  "imagens": {
+    "hero": "https://images.unsplash.com/photo-1557804506-669a67965ba0",
+    "servicos": "https://images.unsplash.com/photo-1460925895917-afdab827c52f",
+    "sobre": "https://images.unsplash.com/photo-1522071820081-009f0129c71c"
+  }
+}

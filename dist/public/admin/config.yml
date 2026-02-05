@@ -1,0 +1,35 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "client/public/assets/images"
+public_folder: "/assets/images"
+
+collections:
+  - name: "content"
+    label: "Conteúdo do Site"
+    files:
+      - file: "client/src/content.json"
+        label: "Página Inicial"
+        name: "home"
+        fields:
+          - {label: "Informações da Empresa", name: "empresaInfo", widget: "object", fields: [
+              {label: "Nome", name: "nome", widget: "string"},
+              {label: "Slogan", name: "slogan", widget: "string"},
+              {label: "Descrição", name: "descricao", widget: "text"},
+              {label: "Telefone", name: "telefone", widget: "string"},
+              {label: "E-mail", name: "email", widget: "string"},
+              {label: "Endereço", name: "endereco", widget: "string"},
+              {label: "WhatsApp (Número)", name: "whatsapp", widget: "string"},
+              {label: "Instagram", name: "instagram", widget: "string"},
+              {label: "Facebook", name: "facebook", widget: "string"}
+            ]}
+          - {label: "Serviços", name: "servicos", widget: "list", fields: [
+              {label: "Título", name: "titulo", widget: "string"},
+              {label: "Descrição", name: "descricao", widget: "text"},
+              {label: "Ícone (Emoji)", name: "icone", widget: "string"}
+            ]}
+          - {label: "Imagens", name: "imagens", widget: "object", fields: [
+              {label: "Banner Principal (Hero)", name: "hero", widget: "image"},
+              {label: "Imagem Sobre", name: "sobre", widget: "image"}
+            ]}
